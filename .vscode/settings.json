@@ -1,0 +1,20 @@
+{
+  // Tell the language server where Playdate's API stubs live
+  "Lua.workspace.library": [
+    "${env:PLAYDATE_SDK_PATH}/CoreLibs"
+  ],
+
+  // Silence "undefined" for Playdate's globals/constants
+  "Lua.diagnostics.globals": [
+    "playdate",
+    "kTextAlignment"
+  ],
+
+  // (Optional) Match Playdate's Lua version; if you see odd warnings, try 5.4 instead.
+  "Lua.runtime.version": "Lua 5.4",
+
+  // (Optional) Fewer "unused/local" nags while you iterate
+  "Lua.diagnostics.disable": [
+    // "lowercase-global", "unused-local"
+  ]
+}

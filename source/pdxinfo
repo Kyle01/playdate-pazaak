@@ -1,0 +1,6 @@
+name=PazaakDemo
+author=Kyle McVeigh
+description=Pazaak Implemented in Lua for the Playdate
+bundleID=com.kylemcveigh.kylesnaketest
+version=0.0.1
+build=1
